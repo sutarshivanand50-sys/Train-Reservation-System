@@ -1,6 +1,6 @@
 # Railway Reservation System
 
-A Java Swing railway booking app with a local SQLite database. Run `run.bat` on Windows; it compiles and launches the app without requiring a MySQL installation. The database is created in the project directory on first run.
+A complete, production-grade, desktop Railway Reservation System built with Java Swing (GUI), MySQL 8+, and JDBC. Designed with an enterprise MVC (Model-View-Controller) pattern with distinct DAO (Data Access Object) and Service layers, featuring BCrypt password hashing, database transaction management with row-level locking (SELECT ... FOR UPDATE), and seamless compatibility with Eclipse IDE and Maven.
 
 ## Demo sign-in
 
